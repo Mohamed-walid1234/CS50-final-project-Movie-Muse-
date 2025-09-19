@@ -1,2 +1,2 @@
-# CS50-final-project-Movie-Muse-
-Movie Muse is a web application that delivers real-time movie recommendations tailored to genres, trends, and user preferences. It features search, filtering (by genre, year, rating), and pagination for smooth browsing. The app integrates with a public movie API to fetch up-to-date movie data for an engaging user experience.
+# Movie-Recommendation-App-using-React-MovieMuse-
+The MovieMuse is an interactive web application built with React, offering personalized movie suggestions based on genres, trends, and user preferences. It features search, filters, pagination, and real-time data from a third-party API. Using Redux for state management, the app focuses on responsive design and an intuitive user experience
